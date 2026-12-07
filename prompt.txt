@@ -1,0 +1,183 @@
+[Beat 1]
+
+subject_definitions:
+<Subject 1> is Li Jinghui, the young male lead, defined by <Picture 2>.
+<Subject 2> is Chuntao, the young woman, defined by <Picture 3>.
+<Subject 3> is the Li family courtyard at dawn, defined by <Picture 1>.
+<Object 1> is the pale cloth satchel worn across <Subject 2>'s body, defined by <Picture 4>.
+<Object 2> are the three bamboo baskets carried on <Subject 1>'s back, defined by <Picture 5>, <Picture 6>, <Picture 7>.
+Voice binding: the first half of <Audio 1> carries <Subject 1>'s timbre, the second half carries <Subject 2>'s timbre.
+
+summary:
+Dawn in the courtyard; <Subject 1> walks out of the kitchen carrying three baskets, <Subject 2> is already waiting at the gate.
+
+retention_analysis:
+<Picture 1>: reference for environment, layout and morning light.
+<Picture 2>: reference for <Subject 1> identity, costume and hairstyle.
+<Picture 3>: reference for <Subject 2> identity, costume and hairstyle.
+<Picture 4>: reference for <Object 1> shape and strap position.
+<Picture 5>, <Picture 6>, <Picture 7>: reference for <Object 2> shape, cloth covering and sugar color.
+<Audio 1>: reference for both speakers' voice timbre only.
+
+detailed_description:
+Medium shot, static camera at chest height. <Subject 3>: earthen walls, wooden gate on the left, kitchen doorway on the right, stone slabs underfoot, cool blue morning light with warm rim from the east. <Subject 1> steps out of the kitchen doorway on the right, three stacked bamboo baskets on his back, the top cloth fluttering slightly. <Subject 2> already stands near the gate, <Object 1> across her body, one hand resting on the strap, chin slightly lifted. They exchange a look; the unresolved argument from last night is visible in both faces. <Subject 1> looks her up and down, then speaks with a smug grin: [Chinese] "哟，还真比鸡起得早啊？鸡还没打鸣呢你就站这儿了。"
+
+overall_soundscape:
+Early morning courtyard ambience, distant rooster, light breeze moving the cloth, faint birdsong, footsteps on stone.
+
+non_diegetic_music:
+None.
+
+||
+
+[Beat 2]
+
+subject_definitions:
+<Subject 1> is Li Jinghui, defined by <Picture 2>. <Subject 2> is Chuntao, defined by <Picture 3>. <Subject 3> is the courtyard, defined by <Picture 1>. <Object 1> is the satchel, defined by <Picture 4>. <Object 2> are the three baskets, defined by <Picture 5>, <Picture 6>, <Picture 7>. Voice binding: first half of <Audio 1> is <Subject 1>, second half is <Subject 2>.
+
+summary:
+<Subject 2> ignores the taunt and questions the weight on his back.
+
+retention_analysis:
+<Picture 1>, <Picture 2>, <Picture 3>, <Picture 4>, <Picture 5>, <Picture 6>, <Picture 7>: identity, costume, prop and environment reference. <Audio 1>: voice timbre reference only.
+
+detailed_description:
+Same medium framing, slight push in. <Subject 2> does not answer the taunt; her eyes drop to the baskets, then back to his face, voice flat and practical. She takes half a step toward him, one hand still on <Object 1> strap. <Subject 1> keeps his chin up, shoulders pulled back under the load. Dialogue: [Chinese] "你就这么背着去镇上？三十多斤的筐，走到镇上肩膀不想要了？"
+
+overall_soundscape:
+Cloth rustling, rope creaking under weight, morning breeze, distant village sounds.
+
+non_diegetic_music:
+None.
+
+||
+
+[Beat 3]
+
+subject_definitions:
+<Subject 1> is Li Jinghui, defined by <Picture 2>. <Subject 2> is Chuntao, defined by <Picture 3>. <Subject 3> is the courtyard, defined by <Picture 1>. <Object 1> is the satchel, defined by <Picture 4>. <Object 2> are the three baskets, defined by <Picture 5>, <Picture 6>, <Picture 7>. Voice binding: first half of <Audio 1> is <Subject 1>, second half is <Subject 2>.
+
+summary:
+<Subject 1> puffs himself up and boasts about his strength.
+
+retention_analysis:
+<Picture 1>, <Picture 2>, <Picture 3>, <Picture 4>, <Picture 5>, <Picture 6>, <Picture 7>: identity, costume, prop and environment reference. <Audio 1>: voice timbre reference only.
+
+detailed_description:
+Close medium shot on <Subject 1>, camera slightly low so the baskets read above his shoulders. He stiffens his neck, lifts his chest, and grins wide with exaggerated pride, one thumb hooked on his own chest strap. Dialogue: [Chinese] "我这是风风火火闯九州！这叫男人气概！哪像你，洗个衣服也慢吞吞的，跟绣花似的，洗到天黑也洗不完！"
+
+overall_soundscape:
+Basket ropes creaking, a short laugh under the words, morning birds, light wind.
+
+non_diegetic_music:
+None.
+
+||
+
+[Beat 4]
+
+subject_definitions:
+<Subject 1> is Li Jinghui, defined by <Picture 2>. <Subject 2> is Chuntao, defined by <Picture 3>. <Subject 3> is the courtyard, defined by <Picture 1>. <Object 1> is the satchel, defined by <Picture 4>. <Object 2> are the three baskets, defined by <Picture 5>, <Picture 6>, <Picture 7>. Voice binding: first half of <Audio 1> is <Subject 1>, second half is <Subject 2>.
+
+summary:
+<Subject 2> fires back without a trace of hesitation.
+
+retention_analysis:
+<Picture 1>, <Picture 2>, <Picture 3>, <Picture 4>, <Picture 5>, <Picture 6>, <Picture 7>: identity, costume, prop and environment reference. <Audio 1>: voice timbre reference only.
+
+detailed_description:
+Medium shot favoring <Subject 2>, camera at her eye level. She plants one hand on her hip, the other still on <Object 1>, and leans in a fraction, eyes bright and unafraid, words fast and clipped. <Subject 1> is visible at the frame edge, jaw tightening. Dialogue: [Chinese] "你懂什么？洗衣裳要搓干净才叫洗衣裳！哪像你，一身蛮力，上个茅房都能撞门框上，没个正形！"
+
+overall_soundscape:
+Cloth slap as her hand meets her hip, morning ambience, a stifled breath from him.
+
+non_diegetic_music:
+None.
+
+||
+
+[Beat 5]
+
+subject_definitions:
+<Subject 1> is Li Jinghui, defined by <Picture 2>. <Subject 2> is Chuntao, defined by <Picture 3>. <Subject 3> is the courtyard, defined by <Picture 1>. <Object 1> is the satchel, defined by <Picture 4>. <Object 2> are the three baskets, defined by <Picture 5>, <Picture 6>, <Picture 7>. Voice binding: first half of <Audio 1> is <Subject 1>, second half is <Subject 2>.
+
+summary:
+<Subject 1> is left speechless, ears red, and gives up the argument.
+
+retention_analysis:
+<Picture 1>, <Picture 2>, <Picture 3>, <Picture 4>, <Picture 5>, <Picture 6>, <Picture 7>: identity, costume, prop and environment reference. <Audio 1>: voice timbre reference only.
+
+detailed_description:
+Close shot on <Subject 1>. His mouth opens, closes, opens again; his ears and neck flush red. He shifts the basket straps with both hands to buy time, then waves her off with a flat palm, half turning away. Dialogue: [Chinese] "得得得！好男不跟女斗！我找大哥借驴车去！"
+
+overall_soundscape:
+Rope creak, an embarrassed exhale, morning birds, distant cart wheels.
+
+non_diegetic_music:
+None.
+
+||
+
+[Beat 6]
+
+subject_definitions:
+<Subject 1> is Li Jinghui, defined by <Picture 2>. <Subject 2> is Chuntao, defined by <Picture 3>. <Subject 3> is the courtyard, defined by <Picture 1>. <Object 1> is the satchel, defined by <Picture 4>. <Object 2> are the three baskets, defined by <Picture 5>, <Picture 6>, <Picture 7>. Voice binding: first half of <Audio 1> is <Subject 1>, second half is <Subject 2>.
+
+summary:
+<Subject 1> turns to leave, then pops back to pull a childish face at her.
+
+retention_analysis:
+<Picture 1>, <Picture 2>, <Picture 3>, <Picture 4>, <Picture 5>, <Picture 6>, <Picture 7>: identity, costume, prop and environment reference. <Audio 1>: voice timbre reference only.
+
+detailed_description:
+Wide medium shot from behind <Subject 2>'s shoulder. <Subject 1> walks toward the gate with the three baskets swaying, then stops, swings his upper body back over his shoulder and pulls a quick exaggerated grimace, tongue out, eyes crossed, before trotting off. No dialogue in this beat.
+
+overall_soundscape:
+Footsteps on stone, baskets creaking rhythmically, cloth flapping, his short laugh, morning ambience.
+
+non_diegetic_music:
+None.
+
+||
+
+[Beat 7]
+
+subject_definitions:
+<Subject 1> is Li Jinghui, defined by <Picture 2>. <Subject 2> is Chuntao, defined by <Picture 3>. <Subject 3> is the courtyard, defined by <Picture 1>. <Object 1> is the satchel, defined by <Picture 4>. <Object 2> are the three baskets, defined by <Picture 5>, <Picture 6>, <Picture 7>. Voice binding: first half of <Audio 1> is <Subject 1>, second half is <Subject 2>.
+
+summary:
+<Subject 2> calls him back and points out the baskets need cloth covers.
+
+retention_analysis:
+<Picture 1>, <Picture 2>, <Picture 3>, <Picture 4>, <Picture 5>, <Picture 6>, <Picture 7>: identity, costume, prop and environment reference. <Audio 1>: voice timbre reference only.
+
+detailed_description:
+Medium shot on <Subject 2>, camera steady. She steps forward one pace, lifts her chin and calls out, one hand raised palm-forward, then points at the cloth on the baskets. Dialogue: [Chinese] "慢着！都得盖上布，走路晃晃悠悠扬起尘来把糖果都弄脏了！"
+
+overall_soundscape:
+Her voice cutting across the yard, footsteps stopping abruptly, cloth settling, morning breeze.
+
+non_diegetic_music:
+None.
+
+||
+
+[Beat 8]
+
+subject_definitions:
+<Subject 1> is Li Jinghui, defined by <Picture 2>. <Subject 2> is Chuntao, defined by <Picture 3>. <Subject 3> is the courtyard, defined by <Picture 1>. <Object 1> is the satchel, defined by <Picture 4>. <Object 2> are the three baskets, defined by <Picture 5>, <Picture 6>, <Picture 7>. Voice binding: first half of <Audio 1> is <Subject 1>, second half is <Subject 2>.
+
+summary:
+<Subject 1> freezes with his back to camera; the baskets' cloth covers settle; he never turns around.
+
+retention_analysis:
+<Picture 1>, <Picture 2>, <Picture 3>, <Picture 4>, <Picture 5>, <Picture 6>, <Picture 7>: identity, costume, prop and environment reference. <Audio 1>: voice timbre reference only.
+
+detailed_description:
+Wide shot from behind <Subject 1>, camera low and static, the gate filling the left of frame. <Subject 1> stops mid-stride, shoulders dropping, back fully to camera, the three baskets and their pale cloth covers filling the lower frame. <Subject 2> stays small in the background near the gate, arms folded. He does not turn, does not speak, does not look back; the shot holds on his still back and the covered baskets until the end of the clip.
+
+overall_soundscape:
+Footsteps cease, cloth flutters once and settles, a single exhale, distant rooster, quiet yard.
+
+non_diegetic_music:
+None.
